@@ -10,6 +10,9 @@
 * At least 107 Mbs of storage
 >  _Created in Unity 5.6.1f1_
 
+# Where To get game
+* You can get a playable version of this game from [clicking here](https://github.com/NicholasArnaud/Unity-ProductionTeams/releases). On this page you would find a download link for the zip folder containing the game. Extract it and you should have a playable build of the game ready.
+
 # Creators
 
 * Nicholas Arnaud - Programmer
