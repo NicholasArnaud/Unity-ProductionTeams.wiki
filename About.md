@@ -8,7 +8,7 @@
 
 * A decent Windows 64-bit computer
 * At least 107 Mbs of storage
-* _Created in Unity 5.6.1f1_
+>  _Created in Unity 5.6.1f1_
 
 # Creators
 
