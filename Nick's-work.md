@@ -18,4 +18,4 @@
 
 ## Animation
 
-* Hooked up alongside the movement behaviour is commands that activate different animations for moving as well as a dying animation upon the players death
+* Hooked up alongside the movement behaviour is commands that activate different animations given to us by our artists for moving as well as a dying animation upon the players death.
