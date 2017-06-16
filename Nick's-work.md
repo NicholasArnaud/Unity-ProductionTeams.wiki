@@ -6,7 +6,7 @@
 
 ## Player Movement
 
-* Control movement with cars have proved to be a great challenge to program however with the end result, an adequate behaviour was achieved to have controls like a car in the real world could have as well as also provide a decent (and not unwelcome) challenge and fun aspect to the game when trying to target the enemy AI player.
+* Control movement with cars has proved to be a great challenge to program however with the end result, an adequate behaviour was achieved to have controls like a car in the real world could have as well as also provide a decent (and not unwelcome) challenge and fun aspect to the game when trying to target the enemy AI player.
 
 ## Enemy Movement
 
